@@ -7,7 +7,7 @@ from sqlalchemy import create_engine
 import logging
 
 
-DATABASE_URL = "postgresql+psycopg2://usr_esri:tOW6J19*7A@10.17.15.40:5432/datahub_center"
+DATABASE_URL = "postgresql+psycopg2://dw_admin:7O=m6*gH8BO1JWtAt1~@10.17.15.44:10232/datahub_center"
 if not DATABASE_URL:
     raise ValueError("DATABASE_URL no está definido. Configure variable de entorno.")
 
